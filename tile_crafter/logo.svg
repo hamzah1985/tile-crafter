@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Tile Crafter</title>
+  <desc id="desc">Three teal pavers form a surface beneath a raised amber tile. Each tile has a complete top and two side faces, with transparent space between tiles.</desc>
+  <!-- Official Placed tile mark. Paint complete tiles from back to front;
+       separate face layers can incorrectly cover the neighboring side faces. -->
+  <g id="left-tile">
+    <path d="M4 34 16 41 16 46 4 39Z" fill="#218f82"/>
+    <path d="M16 41 28 34 28 39 16 46Z" fill="#12695f"/>
+    <path d="M16 27 28 34 16 41 4 34Z" fill="#35b5a3"/>
+  </g>
+  <g id="right-tile">
+    <path d="M36 34 48 41 48 46 36 39Z" fill="#218f82"/>
+    <path d="M48 41 60 34 60 39 48 46Z" fill="#12695f"/>
+    <path d="M48 27 60 34 48 41 36 34Z" fill="#35b5a3"/>
+  </g>
+  <g id="front-tile">
+    <path d="M20 45 32 52 32 57 20 50Z" fill="#218f82"/>
+    <path d="M32 52 44 45 44 50 32 57Z" fill="#12695f"/>
+    <path d="M32 38 44 45 32 52 20 45Z" fill="#28a491"/>
+  </g>
+  <g id="raised-tile">
+    <path d="M20 13 32 20 32 24.5 20 17.5Z" fill="#bf883e"/>
+    <path d="M32 20 44 13 44 17.5 32 24.5Z" fill="#98682e"/>
+    <path d="M32 6 44 13 32 20 20 13Z" fill="#e7b565"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+dist/
+tmp/
+node_modules/
+*.rbz
+*.skp
+*.skb
+.env*
+*.bak*
+.DS_Store

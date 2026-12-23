@@ -1,0 +1,354 @@
+
+:root{--paper:#fafaf8;--white:#fff;--ink:#29362f;--muted:#737b74;--line:#e4e7e1;--field:#f3f4f0;--green:#346a52;--green-dark:#25543f;--soft:#eaf1e9;--orange:#9b6326;--shadow:0 24px 70px #25352619,0 3px 10px #2535260c}
+*{box-sizing:border-box}body{margin:0;background:#e9ece6;background-image:radial-gradient(#a3afa037 .7px,transparent .7px);background-size:12px 12px;color:var(--ink);font:12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit;color:inherit}button{cursor:pointer}button,input,select{outline:none}button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--green);outline-offset:2px}button{border:0;background:none}svg{display:block}button svg{pointer-events:none}button:disabled{opacity:.45;cursor:default}button:hover:not(:disabled){color:var(--green)}[hidden]{display:none!important}.stage{min-height:100vh;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:28px 16px;gap:14px}.study-label{width:352px;display:flex;justify-content:space-between;align-items:center;color:#737d70;font-size:10px;letter-spacing:1.1px;text-transform:uppercase}.study-label span:last-child{letter-spacing:0;text-transform:none;font-variant-numeric:tabular-nums}.app{width:352px;height:660px;max-width:100%;max-height:calc(100dvh - 118px);min-height:420px;background:var(--paper);border:1px solid #cfd5cb;border-radius:12px;box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden;position:relative}.titlebar{height:43px;flex:none;display:flex;align-items:center;padding:0 13px;gap:8px;background:#f3f5ef;border-bottom:1px solid var(--line)}.brand{width:21px;height:21px;color:var(--green)}.app-title{font-size:12px;font-weight:650;letter-spacing:-.15px}.title-actions{margin-left:auto;display:flex;gap:2px}.icon-btn{width:27px;height:27px;display:inline-flex;align-items:center;justify-content:center;border-radius:5px;color:var(--muted);flex:none}.icon-btn:hover{background:#e8ece4}.icon-btn svg,.sm-icon{width:16px;height:16px}.modebar{height:47px;display:flex;align-items:center;padding:0 13px;gap:8px;flex:none}.mode-select{display:flex;align-items:center;gap:8px;font-weight:650;font-size:13px;padding:6px 0}.mode-select .sm-icon{color:var(--green)}.chev{width:12px;height:12px;color:var(--muted);margin-left:5px}.preset-open{margin-left:auto;display:flex;align-items:center;gap:5px;color:var(--muted);font-size:11px;padding:6px}.preset-open svg{width:14px;height:14px}.selection{display:flex;align-items:center;gap:6px;font-size:10px;color:#63725e;padding:6px 13px;border-top:1px solid #edf0e8;border-bottom:1px solid var(--line);background:#f1f4ed;min-height:29px;flex:none}.selection .dot{width:5px;height:5px;background:#6d8b5c;border-radius:50%}.selection .area{margin-left:auto;color:#82907a;font-variant-numeric:tabular-nums}.selection.warn{background:#fcf5e9;color:var(--orange)}.selection.warn .dot{background:var(--orange)}.preview-region{margin:11px 13px 0;flex:none;border:1px solid var(--line);border-radius:7px;overflow:hidden;background:#f0f1eb}.preview-top{height:100px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#f8f9f4,#eaede4)}#surface{display:block;width:100%;height:100%}.preview-label{position:absolute;top:8px;left:9px;color:#8b9387;font-size:9px;letter-spacing:.6px;text-transform:uppercase}.preview-orbit{position:absolute;right:6px;bottom:5px;background:#ffffff7f;width:24px;height:24px}.pattern-select{height:37px;width:100%;padding:0 10px;display:flex;align-items:center;gap:6px;background:#fff;border-top:1px solid var(--line);text-align:left}.pattern-select strong{font-weight:600;font-size:11px}.pattern-select .pattern-kind{font-size:10px;color:var(--muted);margin-left:auto}.tabs{display:flex;gap:23px;padding:0 14px;border-bottom:1px solid var(--line);height:40px;flex:none}.tab{position:relative;height:40px;padding:0 1px;color:var(--muted);font-size:11px}.tab.active{color:var(--green);font-weight:650}.tab.active:after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--green)}.tab .changed{width:4px;height:4px;border-radius:50%;background:var(--green);display:inline-block;vertical-align:middle;margin-left:4px}.content{flex:1;min-height:0;overflow:auto;padding:13px 14px 9px;scrollbar-width:thin;scrollbar-color:#cdd4c8 transparent}.section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;font-size:10px;font-weight:600;color:#596655}.section-head .text-btn{font-size:10px;font-weight:400;color:var(--muted);padding:0}.unit-tag{font-weight:400;color:#889082;font-size:9px}.input-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.input-grid.three{grid-template-columns:1fr 1fr 1fr;gap:7px}.input-label{display:block;font-size:10px;color:var(--muted);margin:0 0 5px}.number-shell{display:flex;align-items:center;border:1px solid #dce1d7;background:var(--white);border-radius:5px;height:31px;overflow:hidden;transition:border-color .15s}.number-shell:focus-within{border-color:var(--green);box-shadow:0 0 0 2px #346a5212}.number-shell input{width:100%;min-width:0;border:0;background:none;padding:5px 8px;font-size:12px;font-variant-numeric:tabular-nums}.number-shell span{font-size:10px;color:#91988b;padding-right:8px;white-space:nowrap}.number-shell input:focus-visible{outline:0}input[type=number]{appearance:textfield}input[type=number]::-webkit-inner-spin-button{appearance:none}.quick-sizes{display:flex;gap:4px;margin:8px 0 13px}.chip{border:1px solid transparent;color:#828a7b;font-size:9px;padding:3px 7px;border-radius:4px;white-space:nowrap}.chip.active{background:var(--soft);color:var(--green);border-color:#d9e6d5}.chip:hover{background:#edf0e7}.divider{border:0;border-top:1px solid var(--line);margin:13px 0 10px}.row{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:36px;font-size:11px}.row>label{flex-shrink:0}.row .number-shell{width:87px;height:28px}.row .number-shell input{font-size:11px}.row .row-select{max-width:171px}.row-select{appearance:none;border:1px solid #dce1d7;background:#fff;border-radius:5px;padding:6px 24px 6px 9px;font-size:11px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10'%3E%3Cpath d='m2 3 3 3 3-3' fill='none' stroke='%23737b74'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 8px center}.full-select{width:100%;height:32px}.range-control{display:flex;align-items:center;gap:7px;max-width:174px;flex:1}.range-control input[type=range]{width:100%;min-width:30px;height:3px;accent-color:var(--green);cursor:pointer}.range-control .number-shell{height:25px;width:51px;flex:none}.range-control .number-shell input{padding:3px 5px;font-size:10px}.range-control .number-shell span{padding-right:4px;font-size:9px}.segmented{display:flex;border:1px solid #dce1d7;border-radius:5px;background:#f0f2ec;padding:2px;gap:2px}.segment{border-radius:3px;padding:4px 9px;font-size:10px;color:var(--muted)}.segment.active{background:#fff;box-shadow:0 1px 3px #26382513;color:var(--green)}.toggle{appearance:none;width:27px;height:16px;border-radius:12px;background:#cbd1c4;position:relative;cursor:pointer;margin:0;flex:none}.toggle:after{content:'';position:absolute;left:2px;top:2px;width:12px;height:12px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #0002;transition:transform .15s}.toggle:checked{background:var(--green)}.toggle:checked:after{transform:translateX(11px)}.hint{font-size:10px;color:#8a9283;line-height:1.55;margin:8px 0}.material-shortcut{width:100%;display:flex;align-items:center;gap:8px;font-size:10px;text-align:left;color:#64705e;padding:8px 0 2px}.tiny-swatch{width:16px;height:16px;border-radius:4px;background:#d5d0c4;border:1px solid #0000000f;flex:none}.material-shortcut .chev{margin-left:auto}details{border-bottom:1px solid var(--line)}summary{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer;font-size:11px;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'›';color:var(--muted);margin-left:0;font-size:16px}summary .summary-value{margin-left:auto;color:var(--muted);font-size:10px}details[open]>summary:after{transform:rotate(90deg)}.details-body{padding:0 0 11px}.footer{flex:none;padding:10px 12px 9px;background:#fff;border-top:1px solid var(--line)}.actions{display:flex;gap:7px}.secondary{display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid #d7ded1;border-radius:6px;background:#fff;font-size:11px;padding:8px 10px;min-height:35px}.secondary svg{width:14px;height:14px}.secondary.selected{background:var(--soft);border-color:var(--green);color:var(--green)}.primary{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:12px;border-radius:6px;background:var(--green);color:#fff;font-size:11px;font-weight:600;min-height:35px;padding:7px 10px;box-shadow:0 1px 2px #17392218}.primary:hover:not(:disabled){background:var(--green-dark);color:#fff}.primary svg{width:14px;height:14px}.footer-note{font-size:9px;color:#949b8e;display:flex;align-items:center;justify-content:space-between;margin-top:7px;min-height:13px}.footer-note .text-btn{font-size:9px;padding:0;color:#778370}.footer-note .text-btn:hover{text-decoration:underline}.overlay{position:absolute;inset:43px 0 0;background:#fafaf8;z-index:20;display:flex;flex-direction:column}.overlay-head{height:49px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;padding:0 13px;flex:none}.overlay-head strong{font-size:12px;font-weight:650}.overlay-head .count{margin-left:auto;font-size:10px;color:var(--muted)}.overlay-scroll{flex:1;min-height:0;overflow:auto;padding:13px;scrollbar-width:thin}.search{width:100%;border:1px solid #dbe0d6;border-radius:5px;background:#fff;height:32px;padding:0 10px;font-size:11px;margin-bottom:12px}.pattern-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.pattern-card{padding:9px 3px 7px;border:1px solid var(--line);background:#fff;border-radius:6px;display:flex;align-items:center;flex-direction:column;gap:7px;min-height:83px;color:#99a58d;position:relative}.pattern-card>svg{width:41px;height:41px}.pattern-card span{font-size:9px;color:#67745d;text-align:center}.pattern-card[aria-pressed=true]{background:var(--soft);border-color:#7fa271;color:var(--green)}.pattern-card[aria-pressed=true]:after{content:'✓';position:absolute;right:5px;top:3px;font-size:9px}.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.mode-card{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid var(--line);border-radius:6px;background:#fff;padding:12px 10px}.mode-card.active{background:var(--soft);border-color:#7fa271}.mode-card>svg{width:22px;height:22px;color:var(--green);flex:none}.mode-card strong{font-weight:600;font-size:12px;display:block}.mode-card small{display:block;color:var(--muted);font-size:9px;margin-top:2px}.overlay-foot{border-top:1px solid var(--line);padding:12px 13px;flex:none;font-size:10px;color:var(--muted)}.overlay-foot .secondary{width:100%}.palette{display:flex;gap:8px;margin:11px 0}.swatch{width:24px;height:24px;border-radius:50%;border:1px solid #0001;position:relative}.swatch.active{outline:1.5px solid var(--green);outline-offset:3px}.color-row{display:flex;gap:7px;align-items:center;min-height:36px}.color-row label{font-size:10px;width:44px;color:var(--muted)}.color-row input[type=color]{width:29px;height:27px;appearance:none;border:1px solid #dce1d7;border-radius:4px;padding:2px;background:#fff;cursor:pointer}.color-row input[type=color]::-webkit-color-swatch-wrapper{padding:0}.color-row input[type=color]::-webkit-color-swatch{border:0;border-radius:2px}.hex{height:27px;flex:1;min-width:0;font:10px ui-monospace,monospace;letter-spacing:.2px;padding:5px 8px;border:1px solid #dce1d7;border-radius:4px;background:#fff}.image-upload{width:100%;border:1px dashed #cbd4c3;display:flex;align-items:center;gap:8px;font-size:10px;color:var(--muted);padding:10px;border-radius:5px;text-align:left;background:#f5f6f1}.image-upload svg{width:17px;height:17px}.texture-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.toast{position:absolute;bottom:84px;left:12px;right:12px;padding:9px 11px;border-radius:6px;background:#2b4034;color:#fff;font-size:10px;z-index:40;box-shadow:0 4px 14px #0002}.progress{height:3px;background:#dfe9da;margin-top:8px;overflow:hidden;border-radius:3px}.progress i{display:block;width:0;height:100%;background:var(--green);animation:build .9s ease forwards}@keyframes build{to{width:100%}}.preset-item{border-bottom:1px solid var(--line);display:flex;align-items:center;gap:5px;min-height:57px}.preset-item>button:first-child{flex:1;text-align:left;padding:8px 0}.preset-item strong{font-size:11px;font-weight:600;display:block}.preset-item small{font-size:10px;color:var(--muted);display:block;margin-top:3px}.preset-name{flex:1;min-width:0;height:32px;padding:0 8px;border:1px solid #dbe0d6;background:#fff;border-radius:5px}.save-row{display:flex;gap:6px}.demo{width:352px;text-align:center;font-size:10px;color:#7e8977}.demo-options{display:flex;gap:2px;align-items:center;justify-content:center}.demo-options>span{margin-right:5px;color:#8e9787;font-size:9px}.demo button{font-size:9px;padding:4px 5px;color:#78866e;border-radius:4px}.demo button.active{background:#dce3d5;color:#425b36}.demo p{font-size:9px;margin:6px 0 0;color:#96a08e}.empty-view{position:absolute;inset:43px 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:var(--paper);z-index:50}.app.collapsed{height:43px!important;min-height:0}.app.collapsed>:not(.titlebar){display:none!important}.app.preview-live .preview-label{color:var(--green)}.app.preview-live .preview-region{border-color:#90ac80}
+@media(max-width:430px){.stage{padding:0;min-height:100dvh;gap:0}.study-label{display:none}.demo{width:100%;height:40px;padding:5px 0;background:#e9ece6;flex:none}.demo p{margin:0;font-size:8px}.app{border-radius:0;width:100%;height:calc(100dvh - 40px);min-height:0;max-height:none;border:0;box-shadow:none}}@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition:none!important}}
+
+/* Host the 352 px concept edge-to-edge in SketchUp's HtmlDialog content area. */
+body{margin:0!important;overflow:hidden!important;background:#e9ece6!important;display:block!important}
+#tc-redesign-root{position:fixed;top:0;right:0;bottom:0;left:0;z-index:10000;display:block;overflow:hidden}
+#tc-redesign-root{color:var(--ink);background:var(--paper);font:12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#tc-redesign-root .app{width:100%;height:100%;max-width:none;max-height:none;min-height:0;border:0;border-radius:0;box-shadow:none;color:var(--ink);background:var(--paper)}
+#tc-legacy-root{position:absolute!important;left:-100000px!important;top:0!important;width:352px!important;height:660px!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important}
+#tc-redesign-root .titlebar{height:43px}
+#tc-redesign-root .content{scrollbar-width:thin}
+/* Usability refinements layered over the preserved concept baseline. */
+#tc-redesign-root .input-label,#tc-redesign-root .section-head,
+#tc-redesign-root .row,#tc-redesign-root .tab{font-size:12px}
+#tc-redesign-root .input-label,#tc-redesign-root .hint,
+#tc-redesign-root .number-shell span,#tc-redesign-root .chip,
+#tc-redesign-root .footer-note{color:var(--muted)}
+#tc-redesign-root .number-shell{min-height:32px}
+#tc-redesign-root .quick-sizes{flex-wrap:wrap;gap:4px;margin-bottom:11px}
+#tc-redesign-root .chip{font-size:11px;min-height:28px;padding:4px 6px}
+#tc-redesign-root .chip.active{color:var(--green)}
+#tc-redesign-root .icon-btn{min-width:30px;min-height:30px}
+#tc-redesign-root .selection{font-size:11px;min-height:32px;line-height:1.4}
+#tc-redesign-root .preview-label{font-size:10px;color:var(--muted)}
+#tc-redesign-root .footer .actions{display:flex;gap:8px}
+#tc-redesign-root #preview{flex:0 0 auto;font-size:11px;padding:8px}
+#tc-redesign-root #preview.selected{background:var(--soft);color:var(--green);border-color:var(--green)}
+#tc-redesign-root #preview.selected:after{content:'ON';font-size:9px;font-weight:700;margin-left:4px}
+#tc-redesign-root #generate{flex:1;min-width:0;padding:8px;font-size:12px}
+#tc-redesign-root .footer-note{display:flex;flex-wrap:wrap;gap:3px 8px;font-size:11px;align-items:center}
+#tc-redesign-root #footer-status{flex:1 1 130px}
+#tc-redesign-root #load-selection{min-height:28px;font-size:11px;text-align:right;margin-left:auto}
+#tc-redesign-root #load-selection.edit-selected{font-weight:600;color:var(--green)}
+#tc-redesign-root #remove-surface{min-height:28px;font-size:11px;margin-left:auto}
+#tc-redesign-root #remove-surface:not([hidden])+#load-selection{margin-left:0}
+#tc-redesign-root:not(.tc-theme-dark){--muted:#626e65}
+#tc-redesign-root .overlay{inset:43px 0 0}
+#tc-redesign-root #surface:focus{outline:2px solid var(--green);outline-offset:-2px}
+@media(max-width:430px){
+  #tc-redesign-root .app{border-radius:0;width:100%;height:100%;min-height:0;max-height:none;border:0;box-shadow:none}
+}
+
+/* CSS.supports(gap) cannot distinguish grid gap from flex gap in older
+   Chromium. compact-legacy.js measures flex gap before enabling margins. */
+.tc-no-flex-gap #tc-redesign-root .titlebar>*+*,
+.tc-no-flex-gap #tc-redesign-root .modebar>*+*,
+.tc-no-flex-gap #tc-redesign-root .mode-select>*+*,
+.tc-no-flex-gap #tc-redesign-root .palette>*+*,
+.tc-no-flex-gap #tc-redesign-root .material-shortcut>*+*,
+.tc-no-flex-gap #tc-redesign-root .image-upload>*+*,
+.tc-no-flex-gap #tc-redesign-root .row>*+*,
+.tc-no-flex-gap #tc-redesign-root summary>*+*{margin-left:8px}
+.tc-no-flex-gap #tc-redesign-root .title-actions>*+*,
+.tc-no-flex-gap #tc-redesign-root .segmented>*+*{margin-left:2px}
+.tc-no-flex-gap #tc-redesign-root .selection>*+*,
+.tc-no-flex-gap #tc-redesign-root .pattern-select>*+*,
+.tc-no-flex-gap #tc-redesign-root .secondary>*+*,
+.tc-no-flex-gap #tc-redesign-root .save-row>*+*{margin-left:6px}
+.tc-no-flex-gap #tc-redesign-root .preset-open>*+*,
+.tc-no-flex-gap #tc-redesign-root .preset-item>*+*{margin-left:5px}
+.tc-no-flex-gap #tc-redesign-root .preset-open>svg{margin-right:5px}
+.tc-no-flex-gap #tc-redesign-root .actions>*+*,
+.tc-no-flex-gap #tc-redesign-root .overlay-head>*+*,
+.tc-no-flex-gap #tc-redesign-root .color-row>*+*,
+.tc-no-flex-gap #tc-redesign-root .range-control>*+*{margin-left:7px}
+.tc-no-flex-gap #tc-redesign-root .tabs>*+*{margin-left:23px}
+.tc-no-flex-gap #tc-redesign-root .quick-sizes>*+*{margin-left:4px}
+.tc-no-flex-gap #tc-redesign-root .mode-card>*+*{margin-left:10px}
+.tc-no-flex-gap #tc-redesign-root .primary>*+*{margin-left:12px}
+.tc-no-flex-gap #tc-redesign-root .pattern-card>*+*{margin-top:7px}
+.tc-no-flex-gap #tc-redesign-root .empty-view>*+*{margin-top:12px}
+.tc-no-flex-gap #tc-redesign-root .titlebar .title-actions,
+.tc-no-flex-gap #tc-redesign-root .modebar .preset-open,
+.tc-no-flex-gap #tc-redesign-root .selection .area,
+.tc-no-flex-gap #tc-redesign-root .pattern-select .pattern-kind,
+.tc-no-flex-gap #tc-redesign-root .overlay-head .count,
+.tc-no-flex-gap #tc-redesign-root .material-shortcut .chev,
+.tc-no-flex-gap #tc-redesign-root summary .summary-value{margin-left:auto}
+.tc-no-flex-gap #tc-redesign-root .mode-select .chev{margin-left:13px}
+.tc-no-flex-gap #tc-redesign-root .pattern-select .chev{margin-left:11px}
+.tc-no-flex-gap #tc-redesign-root summary:after{margin-left:8px}
+
+@supports not (display:grid){
+  #tc-redesign-root .input-grid{display:flex;flex-wrap:wrap;margin-left:-4.5px;margin-right:-4.5px}
+  #tc-redesign-root .input-grid>*{flex:1 1 0;min-width:0;margin-left:4.5px;margin-right:4.5px}
+  #tc-redesign-root .input-grid.three{margin-left:-3.5px;margin-right:-3.5px}
+  #tc-redesign-root .input-grid.three>*{margin-left:3.5px;margin-right:3.5px}
+  #tc-redesign-root .pattern-grid{display:flex;flex-wrap:wrap;margin:-3.5px}
+  #tc-redesign-root .pattern-card{flex:0 0 calc(33.333% - 7px);margin:3.5px}
+  #tc-redesign-root .mode-grid{display:flex;flex-wrap:wrap;margin:-4.5px}
+  #tc-redesign-root .mode-card{flex:0 0 calc(50% - 9px);margin:4.5px}
+}
+
+/* Keep the keyboard map discoverable in Settings without taking space from
+   the primary controls. Keycaps are plain HTML so this also works in the
+   older Chromium embedded by SketchUp. */
+#tc-redesign-root .shortcut-help{border-top:1px solid var(--line);margin-top:10px;padding:11px 0 4px}
+#tc-redesign-root .shortcut-title{font-size:10px;font-weight:600;color:#596655;margin-bottom:6px}
+#tc-redesign-root .shortcut-list{display:flex;flex-direction:column}
+#tc-redesign-root .shortcut-row{display:flex;align-items:center;min-height:27px;color:var(--muted);font-size:10px}
+#tc-redesign-root .shortcut-keys{display:flex;align-items:center;flex:0 0 100px}
+#tc-redesign-root .shortcut-row kbd{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:20px;padding:0 5px;border:1px solid #d5dbd1;border-bottom-color:#c1c9bd;border-radius:4px;background:#f7f8f4;color:#4f5d50;font:600 9px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 1px 0 #d5dbd1}
+#tc-redesign-root .shortcut-row kbd+kbd{margin-left:3px}
+#tc-redesign-root .shortcut-keys b{margin:0 3px;color:#9aa197;font-size:10px;font-weight:400}
+#tc-redesign-root .shortcut-row>span:last-child{line-height:1.3}
+
+/* Appearance is kept on the compact shell so SketchUp's document chrome and
+   the legacy form remain untouched. System follows the host's color scheme. */
+#tc-redesign-root.tc-theme-light{color-scheme:light}
+#tc-redesign-root.tc-theme-dark{color-scheme:dark;--paper:#202620;--white:#29322b;--ink:#edf3ed;--muted:#aab7ac;--line:#3b473e;--field:#2a342d;--green:#79c18a;--green-dark:#9bd7a8;--soft:#273a2d;--orange:#e3ad62;--shadow:0 24px 70px #0008,0 3px 10px #0006}
+#tc-redesign-root.tc-theme-dark .titlebar{background:#252d27;border-color:var(--line)}
+#tc-redesign-root.tc-theme-dark .titlebar,
+#tc-redesign-root.tc-theme-dark .overlay,
+#tc-redesign-root.tc-theme-dark .overlay-head,
+#tc-redesign-root.tc-theme-dark .overlay-foot{color:var(--ink)}
+#tc-redesign-root.tc-theme-dark .icon-btn:hover{background:#303b32}
+#tc-redesign-root.tc-theme-dark .selection{color:#a9c2ad;background:#25352a;border-top-color:#2d3a30}
+#tc-redesign-root.tc-theme-dark .selection .dot{background:#79c18a}
+#tc-redesign-root.tc-theme-dark .selection .area{color:#91a596}
+#tc-redesign-root.tc-theme-dark .selection.warn{background:#4a3720;color:var(--orange)}
+#tc-redesign-root.tc-theme-dark .preview-region{background:#202820}
+#tc-redesign-root.tc-theme-dark .preview-top{background:radial-gradient(ellipse at 50% 45%,#303930,#202620)}
+#tc-redesign-root.tc-theme-dark .preview-orbit{background:#ffffff1c}
+#tc-redesign-root.tc-theme-dark .pattern-select{background:#29322b}
+#tc-redesign-root.tc-theme-dark .preview-label{color:#9aaa9c}
+#tc-redesign-root.tc-theme-dark .content{scrollbar-color:#4b594d transparent}
+#tc-redesign-root.tc-theme-dark .section-head{color:#acb9ad}
+#tc-redesign-root.tc-theme-dark .unit-tag{color:#91a092}
+#tc-redesign-root.tc-theme-dark .number-shell{border-color:#48564b;background:#29322b}
+#tc-redesign-root.tc-theme-dark .number-shell span{color:#9aa99d}
+#tc-redesign-root.tc-theme-dark .chip{color:#a1afa3}
+#tc-redesign-root.tc-theme-dark .chip:hover{background:#2c392f}
+#tc-redesign-root.tc-theme-dark .chip.active{border-color:#4d7657}
+#tc-redesign-root.tc-theme-dark .row-select{border-color:#48564b;background-color:#29322b}
+#tc-redesign-root.tc-theme-dark .segmented{border-color:#48564b;background:#202720}
+#tc-redesign-root.tc-theme-dark .segment.active{background:#344338}
+#tc-redesign-root.tc-theme-dark .toggle{background:#536057}
+#tc-redesign-root.tc-theme-dark .toggle:checked{background:var(--green)}
+#tc-redesign-root.tc-theme-dark .hint{color:#94a398}
+#tc-redesign-root.tc-theme-dark .material-shortcut{color:#a7b5a8}
+#tc-redesign-root.tc-theme-dark .footer{background:#232a24}
+#tc-redesign-root.tc-theme-dark .secondary{border-color:#48564b;background:#29322b}
+#tc-redesign-root.tc-theme-dark .footer-note{color:#929f94}
+#tc-redesign-root.tc-theme-dark .footer-note .text-btn{color:#a1aea2}
+#tc-redesign-root.tc-theme-dark .text-btn{color:var(--muted)}
+#tc-redesign-root.tc-theme-dark .overlay{background:#202620}
+#tc-redesign-root.tc-theme-dark .overlay-head{border-color:var(--line)}
+#tc-redesign-root.tc-theme-dark .search{border-color:#48564b;background:#29322b}
+#tc-redesign-root.tc-theme-dark .pattern-card{background:#29322b}
+#tc-redesign-root.tc-theme-dark .pattern-card span{color:#a3b0a4}
+#tc-redesign-root.tc-theme-dark .mode-card{background:#29322b}
+#tc-redesign-root.tc-theme-dark .swatch{border-color:#ffffff22}
+#tc-redesign-root.tc-theme-dark .color-row input[type=color],
+#tc-redesign-root.tc-theme-dark .hex,
+#tc-redesign-root.tc-theme-dark .image-upload,
+#tc-redesign-root.tc-theme-dark .preset-name{border-color:#48564b;background:#29322b}
+#tc-redesign-root.tc-theme-dark .image-upload{border-color:#4b5b4c;background:#252d27}
+#tc-redesign-root.tc-theme-dark .progress{background:#39473b}
+#tc-redesign-root.tc-theme-dark .shortcut-title{color:#acb9ad}
+#tc-redesign-root.tc-theme-dark .shortcut-row kbd{border-color:#4d5b4f;border-bottom-color:#647266;background:#29332c;color:#dce8de;box-shadow:0 1px 0 #4d5b4f}
+#tc-redesign-root .appearance-help{border-top:1px solid var(--line);margin-top:10px;padding:11px 0 4px}
+#tc-redesign-root .appearance-row{display:flex;align-items:center;justify-content:space-between;min-height:32px;color:var(--muted);font-size:11px}
+#tc-redesign-root .theme-segment .segment{min-width:46px;padding-left:8px;padding-right:8px}
+
+/* Chromium 52 fallbacks: keep the compact inspector usable when newer units,
+   inset, focus-visible, and flex gap are ignored by the embedded browser. */
+#tc-redesign-root button:focus,
+#tc-redesign-root select:focus,
+#tc-redesign-root input:focus,
+#tc-redesign-root summary:focus{outline:2px solid var(--green);outline-offset:2px}
+/* Keep legacy keyboard focus visible without outlining mouse/touch drags.
+   Use input modality because older SketchUp browsers lack :focus-visible. */
+#tc-redesign-root.tc-pointer-focus button:focus,
+#tc-redesign-root.tc-pointer-focus select:focus,
+#tc-redesign-root.tc-pointer-focus input:focus,
+#tc-redesign-root.tc-pointer-focus summary:focus,
+#tc-redesign-root.tc-pointer-focus #surface:focus{outline:none}
+#tc-redesign-root .app{max-height:none}
+#tc-redesign-root .overlay,
+#tc-redesign-root .empty-view{top:43px;right:0;bottom:0;left:0}
+.stage> * + *{margin-top:14px}
+@media(max-width:430px){
+  .stage{min-height:100vh}
+  .stage> * + *{margin-top:0}
+  #tc-redesign-root .app{height:100%}
+}
+
+/* SketchUp's older WebDialog does not understand alpha-hex colors or the
+   unprefixed form-control properties. Keep equivalent fallbacks after the
+   modern declarations so the compact inspector retains its visual language. */
+:root{--shadow:0 24px 70px rgba(37,53,38,.098),0 3px 10px rgba(37,53,38,.047)}
+body{background-image:radial-gradient(rgba(163,175,160,.216) .7px,transparent .7px)}
+.preview-orbit{background:rgba(255,255,255,.498)}
+.number-shell:focus-within{box-shadow:0 0 0 2px rgba(52,106,82,.071)}
+.segment.active{box-shadow:0 1px 3px rgba(38,56,37,.075)}
+.toggle:after{box-shadow:0 1px 2px rgba(0,0,0,.008)}
+.toast{box-shadow:0 4px 14px rgba(0,0,0,.008)}
+.tiny-swatch{border-color:rgba(0,0,0,.059)}
+.primary{box-shadow:0 1px 2px rgba(23,57,34,.094)}
+.swatch{border-color:rgba(0,0,0,.004)}
+#tc-redesign-root.tc-theme-dark{--shadow:0 24px 70px rgba(0,0,0,.031),0 3px 10px rgba(0,0,0,.024)}
+#tc-redesign-root.tc-theme-dark .preview-orbit{background:rgba(255,255,255,.11)}
+#tc-redesign-root.tc-theme-dark .swatch{border-color:rgba(255,255,255,.133)}
+
+input[type=number]{-webkit-appearance:textfield}
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none}
+.row-select,
+.toggle,
+.color-row input[type=color]{-webkit-appearance:none}
+
+/* accent-color is ignored by Chromium 52. Draw the range affordance there
+   explicitly while leaving newer browsers on their native accent styling. */
+@supports not (accent-color:green){
+  .range-control input[type=range]{-webkit-appearance:none;appearance:none;background:transparent}
+  .range-control input[type=range]::-webkit-slider-runnable-track{height:3px;border-radius:3px;background:#cbd1c4}
+  .range-control input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;margin-top:-5px;border:2px solid #fff;border-radius:50%;background:var(--green);box-shadow:0 1px 2px rgba(0,0,0,.16)}
+}
+
+/* Window Crafter-style surface and pattern navigation. These rules are kept
+   after the host overrides because the two controls are mounted by the
+   compact adapter without changing the approved base shell. */
+#tc-redesign-root .modebar{height:39px;padding-top:2px;padding-bottom:0}
+#tc-redesign-root .mode-section-label{font-size:11px;color:var(--muted);font-weight:600;white-space:nowrap}
+#tc-redesign-root .mode-select{font-size:11px;font-weight:500;color:var(--muted);padding-top:5px;padding-bottom:5px}
+#tc-redesign-root .mode-select .sm-icon{width:15px;height:15px}
+#tc-redesign-root .mode-select .chev{width:10px;height:10px}
+#tc-redesign-root .surface-type-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,1fr);gap:2px 4px;padding:5px 13px 7px;background:var(--paper);border-bottom:1px solid var(--line);flex:none}
+#tc-redesign-root .surface-type-card{min-width:0;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:5px 3px 4px;border:1px solid transparent;border-radius:6px;color:var(--muted);font-size:10px;line-height:1.15;text-align:center}
+#tc-redesign-root .surface-type-card .sm-icon{width:24px;height:24px;color:#7b8980}
+#tc-redesign-root .surface-type-card:hover:not(:disabled){background:#f2f5f0;color:var(--green)}
+#tc-redesign-root .surface-type-card:hover:not(:disabled) .sm-icon{color:var(--green)}
+#tc-redesign-root .surface-type-card.active{background:var(--soft);border-color:#7fa271;color:var(--green);font-weight:600}
+#tc-redesign-root .surface-type-card.active .sm-icon{color:var(--green)}
+#tc-redesign-root .surface-type-grid[hidden]{display:none!important}
+#tc-redesign-root .pattern-disclosure{flex:none;margin:8px 13px 0;border:1px solid var(--line);border-radius:7px;background:var(--paper);overflow:hidden}
+#tc-redesign-root .pattern-summary{min-height:48px;padding:5px 10px;gap:8px;background:var(--paper);font-size:11px}
+#tc-redesign-root .pattern-summary:after{content:'›';font-size:18px;color:var(--muted);margin-left:3px;transform:none}
+#tc-redesign-root .pattern-disclosure[open]>.pattern-summary:after{transform:rotate(90deg)}
+#tc-redesign-root .pattern-summary-icon{width:27px;height:27px;display:flex;align-items:center;justify-content:center;flex:none;color:var(--green)}
+#tc-redesign-root .pattern-summary-icon svg{width:25px;height:25px}
+#tc-redesign-root .pattern-summary-copy{min-width:0;display:flex;flex-direction:column;gap:1px}
+#tc-redesign-root .pattern-summary-copy strong{font-size:11px;font-weight:600;color:var(--ink)}
+#tc-redesign-root .pattern-summary-copy small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:10px}
+#tc-redesign-root .pattern-summary-action{margin-left:auto;color:var(--muted);font-size:10px;white-space:nowrap}
+#tc-redesign-root .pattern-disclosure-body{max-height:290px;overflow:auto;padding:0 10px 11px;border-top:1px solid var(--line);scrollbar-width:thin;scrollbar-color:#cdd4c8 transparent}
+#tc-redesign-root .pattern-count-row{display:flex;align-items:center;gap:7px;padding-top:10px}
+#tc-redesign-root .pattern-count{flex:none;color:var(--muted);font-size:9px;white-space:nowrap}
+#tc-redesign-root .pattern-disclosure .pattern-grid{margin-top:10px}
+#tc-redesign-root .pattern-disclosure .pattern-card{min-height:74px;padding-top:7px;padding-bottom:6px}
+#tc-redesign-root .pattern-disclosure .pattern-card>svg{width:36px;height:36px}
+#tc-redesign-root .pattern-empty{margin:12px 0 2px}
+#tc-redesign-root.tc-theme-dark .surface-type-card:hover:not(:disabled){background:#2c392f}
+#tc-redesign-root.tc-theme-dark .surface-type-card .sm-icon{color:#9ab0a2}
+#tc-redesign-root.tc-theme-dark .surface-type-card.active .sm-icon,
+#tc-redesign-root.tc-theme-dark .surface-type-card:hover:not(:disabled) .sm-icon{color:var(--green)}
+#tc-redesign-root.tc-theme-dark .pattern-summary-copy strong{color:var(--ink)}
+#tc-redesign-root.tc-theme-dark .pattern-disclosure-body{scrollbar-color:#4b594d transparent}
+.tc-no-flex-gap #tc-redesign-root .surface-type-card>*+*{margin-top:4px}
+.tc-no-flex-gap #tc-redesign-root .pattern-summary>*+*{margin-left:8px}
+@supports not (display:grid){
+  #tc-redesign-root .surface-type-grid{display:flex;flex-wrap:wrap;margin:-1px;padding:6px 11px 7px}
+  #tc-redesign-root .surface-type-card{flex:0 0 calc(33.333% - 4px);margin:1px 2px}
+}
+
+/* Scroll the workspace as a whole; libraries and settings share its height. */
+#tc-redesign-root .workspace-scroll{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
+#tc-redesign-root .workspace-scroll .content{flex:none;overflow:visible;min-height:160px}
+#tc-redesign-root .workspace-scroll .pattern-disclosure-body{max-height:none;overflow:visible}
+#tc-redesign-root .workspace-scroll .tabs{position:sticky;top:0;background:var(--paper);z-index:2}
+#tc-redesign-root .footer{flex-shrink:0}
+
+#tc-redesign-root .direct-settings-section{padding:10px 0;border-bottom:1px solid var(--line)}
+#tc-redesign-root .texture-controls .texture-name{min-width:0;overflow-wrap:break-word;word-break:break-word}
+
+/* Construction inspector: Layout / Construction / Finish, September 2026. */
+#tc-redesign-root .tabs .tab{font-size:12px;min-height:38px}
+#tc-redesign-root .content{padding:6px 16px 18px}
+#tc-redesign-root .inspector-section{padding:12px 0 16px;border-bottom:1px solid var(--line)}
+#tc-redesign-root .inspector-section:last-child{border-bottom:0}
+#tc-redesign-root .inspector-section .section-head{display:flex;align-items:center;margin-bottom:12px;gap:8px}
+#tc-redesign-root .inspector-section .section-head>span:first-child{color:var(--ink);font-size:12px;letter-spacing:0;text-transform:none;font-weight:600;margin-right:auto}
+#tc-redesign-root .section-state{font-size:9px!important;font-weight:400;color:var(--muted);white-space:nowrap}
+#tc-redesign-root .section-state.modified{color:var(--green)}
+#tc-redesign-root .number-shell{min-height:32px}
+#tc-redesign-root .number-shell input{font-size:12px;padding-top:6px;padding-bottom:6px}
+#tc-redesign-root .row{min-height:38px}
+#tc-redesign-root .row>label{font-size:11px;line-height:1.4}
+#tc-redesign-root .edge-choices{display:flex;margin:4px -4px 10px}
+#tc-redesign-root .edge-choice{flex:1;min-width:0;margin:0 4px;border:1px solid var(--line);border-radius:7px;padding:8px 4px;background:var(--paper);font-size:11px}
+#tc-redesign-root .shape-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:4px 0 10px}
+#tc-redesign-root .shape-choices .edge-choice{margin:0}
+#tc-redesign-root .edge-choice svg{width:62px;height:35px;margin:0 auto 4px;fill:none;stroke:var(--muted);stroke-width:2}
+#tc-redesign-root .edge-choice.active{border-color:var(--green);background:var(--soft);color:var(--green)}
+#tc-redesign-root .edge-choice.active svg{stroke:var(--green)}
+#tc-redesign-root .preview-region{margin:10px 13px 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;flex:none;background:var(--paper)}
+#tc-redesign-root .preview-top{height:158px;position:relative}
+#tc-redesign-root .sample-toolbar{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;border-bottom:1px solid var(--line);color:var(--muted);font-size:10px}
+#tc-redesign-root .sample-toolbar button{padding:4px 9px;border-radius:4px;font-size:10px}
+#tc-redesign-root .sample-toolbar button[aria-pressed=true]{background:var(--soft);color:var(--green);font-weight:600}
+#tc-redesign-root #section-sample{height:100%;padding:0 8px}
+#tc-redesign-root #section-sample svg{width:100%;height:131px}
+#tc-redesign-root .section-stock{fill:var(--soft);stroke:var(--green);stroke-width:1.3}
+#tc-redesign-root .section-joint{fill:var(--muted);opacity:.55}
+#tc-redesign-root .section-dimension{stroke:var(--muted);stroke-width:1;fill:none}
+#tc-redesign-root #section-sample text{fill:var(--muted);font:10px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#tc-redesign-root .section-active{stroke:#c88c36;stroke-width:2.5;opacity:1}
+#tc-redesign-root .sample-caption{margin:0;text-align:center;font-size:9px;color:var(--muted)}
+#tc-redesign-root .inspector-section details{margin-top:10px;border:0;background:transparent}
+#tc-redesign-root .inspector-section details summary{padding:8px 0;font-size:11px}
+#tc-redesign-root .inspector-section .details-body{padding:4px 0}
+#tc-redesign-root .field-modified .number-shell{border-left:2px solid var(--green)}
+#tc-redesign-root .hint{line-height:1.5}
+#tc-redesign-root .row-select{min-height:32px}
+#tc-redesign-root .surface-type-grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,auto);gap:6px;padding:5px 13px 10px}
+#tc-redesign-root .surface-type-card{min-height:68px;padding:8px 4px;font-size:12px;font-weight:500;gap:6px}
+#tc-redesign-root .surface-type-card .sm-icon{width:30px;height:30px}
+#tc-redesign-root .preview-top{height:120px}
+#tc-redesign-root #section-sample svg{height:97px}
+#tc-redesign-root .sample-caption{font-size:8px}
+#tc-redesign-root .number-shell input.field-modified{box-shadow:inset 2px 0 var(--green)}
+#tc-redesign-root .color-row{grid-template-columns:78px 28px minmax(0,1fr) 22px}
+#tc-redesign-root .color-row>label{min-width:70px;line-height:1.35}
+@supports not (display:grid){
+  #tc-redesign-root .surface-type-card{flex:0 0 calc(33.333% - 4px)}
+}
+
+/* Readability pass: comfortable labels and larger surface thumbnails. */
+#tc-redesign-root .tabs .tab{font-size:13px}
+#tc-redesign-root .row>label,
+#tc-redesign-root .input-label,
+#tc-redesign-root .color-row>label,
+#tc-redesign-root .mode-section-label{font-size:12px}
+#tc-redesign-root .number-shell input{font-size:14px}
+#tc-redesign-root .number-shell>span{font-size:11px}
+#tc-redesign-root .inspector-section .section-head>span:first-child{font-size:13px}
+#tc-redesign-root .section-state{font-size:11px!important}
+#tc-redesign-root .text-btn,
+#tc-redesign-root .hint,
+#tc-redesign-root .footer-note,
+#tc-redesign-root .sample-toolbar,
+#tc-redesign-root .sample-toolbar button{font-size:11px}
+#tc-redesign-root .pattern-summary-copy strong{font-size:12px}
+#tc-redesign-root .pattern-summary-copy small{font-size:12px}
+#tc-redesign-root .pattern-summary-action{font-size:11px}
+#tc-redesign-root .edge-choice,
+#tc-redesign-root .row-select,
+#tc-redesign-root .segment{font-size:12px}
+#tc-redesign-root #section-sample text{font-size:12px}
+#tc-redesign-root .sample-caption{font-size:10px}
+#tc-redesign-root .preview-top{height:126px}
+#tc-redesign-root .inspector-section .section-head{flex-wrap:wrap}
