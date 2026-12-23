@@ -1,0 +1,67 @@
+# RuboCop config for Tile Crafter (SketchUp extension).
+#
+# Philosophy: this is mature, hand-formatted geometry code with a deliberate,
+# consistent style — column-aligned hashes, flat `module A / module B` nesting,
+# and many-argument builder calls. RuboCop is used here to catch CORRECTNESS
+# problems (real bugs, security issues, and SketchUp-extension rules), NOT to
+# enforce a code formatter. So the Layout/Style/Metrics/Naming departments are
+# off (aside from a little hygiene), while Lint, Security and the Sketchup*
+# cops stay on. Same approach as Windows Maker V3 / Window Crafter.
+#
+# Run from the project root:  rubocop
+# (the rubocop-sketchup plugin loads via `plugins:` below)
+
+plugins:
+  - rubocop-sketchup
+
+AllCops:
+  # The extension still promises SketchUp 2017 support, whose embedded Ruby is 2.2.
+  # Keep the parser floor here; modern SketchUp/PBR calls are guarded at runtime.
+  TargetRubyVersion: 2.2
+  DisabledByDefault: false
+  NewCops: disable
+  SketchUp:
+    SourcePath: .                # extension root: loader tile_crafter.rb + tile_crafter/
+    EncryptedExtension: true     # shipped signed/encrypted via the SketchUp portal (main.rb → main.rbe)
+    TargetSketchUpVersion: 2017.0
+
+# ── SketchUp extension correctness — the cops that actually matter ──────────
+SketchupDeprecations:
+  Enabled: true
+SketchupPerformance:
+  Enabled: true
+SketchupRequirements:
+  Enabled: true
+SketchupSuggestions:
+  Enabled: true
+SketchupBugs:
+  Enabled: true                  # currently clean — keep it that way
+# The dist/ folder holds built release RBZs we hand to the signing portal.
+# FileStructure counts it as a second "support directory" and errors, even though
+# the real structure (tile_crafter.rb + tile_crafter/) is correct — so turn off
+# just this sub-cop; the rest of SketchupRequirements stays on.
+SketchupRequirements/FileStructure:
+  Enabled: false
+
+# ── Real bugs & security stay ON (their defaults) ──────────────────────────
+Lint:
+  Enabled: true
+Security:
+  Enabled: true
+
+# ── Formatting departments OFF — the style here is intentional ─────────────
+Layout:
+  Enabled: false
+Style:
+  Enabled: false
+Metrics:
+  Enabled: false
+Naming:
+  Enabled: false
+
+# ── …kept on for genuine hygiene / cross-file consistency ──────────────────
+Layout/TrailingWhitespace:
+  Enabled: true
+Style/StringLiterals:
+  Enabled: true
+  EnforcedStyle: double_quotes   # this codebase is double-quoted throughout

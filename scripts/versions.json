@@ -1,0 +1,10 @@
+{
+  "tile_crafter": {
+    "major": 1,
+    "loader": "tile_crafter.rb",
+    "runtime": "tile_crafter/main.rb",
+    "html": "tile_crafter/dialog.html",
+    "ui": "tile_crafter/redesign.js",
+    "readme": "README.md"
+  }
+}

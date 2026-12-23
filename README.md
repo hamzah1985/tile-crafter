@@ -4,7 +4,7 @@ Create patterned surfaces on SketchUp faces, from a tiled bathroom wall to a pav
 
 ![Tiled walls and floor in SketchUp](docs/listing-01-textured-interior.jpg)
 
-**Try it** — Select a rectangular face and open **Extensions → Tile Crafter**. Choose a pattern, set the dimensions and click **Generate**. For a shape of your own, choose **Tiles → Custom Tile**. Select the generated group to update that surface.
+**Try it** â€” Select a rectangular face and open **Extensions â†’ Tile Crafter**. Choose a pattern, set the dimensions and click **Generate**. For a shape of your own, choose **Tiles â†’ Custom Tile**. Select the generated group to update that surface.
 
 | Material samples | Roof coverings |
 | --- | --- |
@@ -16,7 +16,9 @@ Source version **1.1215.0931**.
 
 ## Installation
 
-For an RBZ release, use SketchUp’s **Extension Manager → Install Extension**. The GitHub source ZIP contains development files. To test from source, copy both `tile_crafter.rb` and the `tile_crafter/` folder into the Plugins directory of a SketchUp test profile and restart SketchUp. Load only one copy.
+1. [Download the source ZIP from GitHub](https://github.com/hamzah1985/tile-crafter/archive/refs/heads/main.zip) and extract it.
+2. Close SketchUp. Copy **both** `tile_crafter.rb` and the entire `tile_crafter/` folder from the extracted directory into your SketchUp **Plugins** directory.
+3. Restart SketchUp and choose **Extensions → Tile Crafter**.
 
 ## Contributing
 
@@ -31,4 +33,4 @@ for check in scripts/verify_*.js; do node "$check" || exit 1; done
 
 ## License
 
-Copyright © 2026 Bogdan Demchenko. Original project code is released under the [GNU General Public License version 3 only](LICENSE). Contributions are welcome under the same license. See the [SketchUp Bridge notice](tile_crafter/support/NOTICE.md) and [Lucide icon license](tile_crafter/support/LUCIDE-LICENSE.txt) for third-party terms.
+Copyright Â© 2026 Bogdan Demchenko. Original project code is released under the [GNU General Public License version 3 only](LICENSE). Contributions are welcome under the same license. See the [SketchUp Bridge notice](tile_crafter/support/NOTICE.md) and [Lucide icon license](tile_crafter/support/LUCIDE-LICENSE.txt) for third-party terms.

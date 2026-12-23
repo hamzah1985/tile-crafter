@@ -67,4 +67,9 @@ check('all six runtime surface icons match the mockup SVGs', () => {
   assert.deepEqual(Object.keys(actualIcons).sort(), ['panel', 'road', 'roof', 'stone', 'terrain', 'tile']);
   assert.deepEqual(actualIcons, referenceIcons);
 });
-console.log('Compact design fidelity verification passed (' + checks + ' checks; shell, base CSS, six surface icons).');
+check('original UI backup is preserved byte for byte', () => {
+  const backup = fs.readFileSync(path.join(root, 'mockups/original-ui/dialog.html'));
+  assert.equal(sha(backup), 'e71cfeedcde0df8166650353fb1fd142a4a42226187234bae385a50e10e6bcd2');
+});
+
+console.log('Compact design fidelity verification passed (' + checks + ' checks; shell, base CSS, six surface icons, original backup).');
